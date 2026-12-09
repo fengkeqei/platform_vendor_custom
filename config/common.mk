@@ -52,7 +52,7 @@ endif
 
 # Lineage-specific file
 PRODUCT_COPY_FILES += \
-    vendor/custom/config/permissions/privapp-permissions-lineagehw.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-lineagehw.xml
+    vendor/custom/config/permissions/privapp-permissions-oemhw.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-oemhw.xml
 
 # Google Photos Pixel Exclusive XML
 PRODUCT_COPY_FILES += \
@@ -89,7 +89,6 @@ PRODUCT_PACKAGES += \
     uwuSettingsExt \
     LyricFetchExt \
     uwuClock \
-    CatShare \
     uwuAICore \
     uwuPrism
 
